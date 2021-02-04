@@ -1,0 +1,1 @@
+To install the firmware you need a SD card which has been most likely supplied with your display. Copy the firmware file for your display (which is located in the binaries/ folder) onto the SD card and insert it into your display. After power cycling, the firmware-flash screen should popup and disappear automatically.
