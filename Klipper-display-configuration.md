@@ -57,7 +57,9 @@ Some controlboard/display combinations do not work with the stock `lcd_type: st7
  </tr> 
 </table>
 
-Please note that the `emulated_st7920` uses the Klipper software_spi implementation which requires the pin `spi_software_miso_pin` to be set even if it is not used by the display driver. You can assign any unused pin of your control to this config entry. A comparison of a successful migration is shown below:
+Please note that the `emulated_st7920` uses the Klipper software_spi implementation which requires the pin `spi_software_miso_pin` to be set even if it is not used by the display driver. You can assign any unused pin of your control to this config entry. A good choise for the dummy pin would be the `d5_pin` of the LCD2004 display driver which - for the most control boards - is labeled by `EXP1_6`. However, this might be different on your specific setup so please verify that yourself.
+
+A comparison of a successful migration is shown below:
 
 <table>
  <tr>
