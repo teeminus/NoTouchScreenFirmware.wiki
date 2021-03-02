@@ -8,7 +8,7 @@ If your display does not work with your display config, please check the known w
 1. Make sure you flashed the correct firmware for your screen. Restart Klipper host and firmware after flashing the display.
 2. Check the cabling if the connectors are plugged into the correct sockets, e.g. EXP1->EXP1 etc.
 3. Check if your display backlight flashes (turns off and on again) when restarting Klipper host or firmware. If this does not happen, follow the instructions in the `Migrate to new display driver` section below.
-3. Flash your screen with the corresponding firmware from the binaries/debug/ folder. This firmware adds a visual indicator to the top of the screen which shows, if the display receives data from Klipper. If data is received from Klipper, the empty space on both sides of the firmware title will be filled with pixel data which might look like noise or scrambled screen data.
+3. Flash your screen with the corresponding firmware from the binaries/_debug/ folder. This firmware adds a visual indicator to the top of the screen which shows, if the display receives data from Klipper. If data is received from Klipper, the empty space on both sides of the firmware title will be filled with pixel data which might look like noise or scrambled screen data.
    1. Check the left side of the firmware title. When restarting Klipper host or firmware, this display section should change. If that does not happen, your display pins are not configured correctly.
    2. Check the right side of the firmware title. This section should update as well when restarting Klipper host or firmware. If this section is only updated once during display start, follow the instructions in the `Migrate to new display driver` section below.
 
