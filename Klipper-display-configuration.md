@@ -213,6 +213,16 @@ sid_pin: EXP1_3
 encoder_pins: ^EXP2_3, ^EXP2_5
 click_pin: ^!EXP1_2
 ```
+```
+[display]
+lcd_type: emulated_st7920
+spi_software_miso_pin: EXP1_6
+spi_software_mosi_pin: EXP1_3
+spi_software_sclk_pin: EXP1_5
+en_pin: EXP1_4
+encoder_pins: ^EXP2_3, ^EXP2_5
+click_pin: ^!EXP1_2
+```
 
 ## TFT35v3 E3 and BTT SKR Mini E3 v1.2
 Tested by: [emtrax-ltd](https://github.com/emtrax-ltd)
