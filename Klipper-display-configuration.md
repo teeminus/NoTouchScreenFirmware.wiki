@@ -172,7 +172,7 @@ lcd_type: emulated_st7920
 en_pin: PD10
 spi_software_sclk_pin: EXP1_5
 spi_software_mosi_pin: EXP1_3
-spi_software_miso_pin: PG3
+spi_software_miso_pin: EXP1_6
 encoder_pins: ^EXP2_5, ^EXP2_3
 click_pin: ^!EXP1_2
 ```
