@@ -247,6 +247,24 @@ encoder_pins: ^EXP2_3, ^EXP2_5
 click_pin: ^!EXP1_2
 ```
 
+## TFT35v3 E3 and BTT SKR E3 Turbo
+Tested by: [samia3d](https://github.com/samia3d)
+```
+[board_pins]
+aliases:
+    # EXP1 header
+    EXP1_1=P2.8,  EXP1_3=P0.19, EXP1_5=P0.20, EXP1_7=P0.17, EXP1_9=<GND>,
+    EXP1_2=P0.16, EXP1_4=<RST>, EXP1_6=P0.15, EXP1_8=P0.18, EXP1_10=<5V>
+
+[display]
+lcd_type: st7920
+cs_pin: EXP1_7
+sclk_pin: EXP1_6
+sid_pin: EXP1_8
+encoder_pins: ^EXP1_5, ^EXP1_3
+click_pin: ^!EXP1_2
+```
+
 ## TFT35v3 E3 and BTT SKR Mini E3 v1.2
 Tested by: [emtrax-ltd](https://github.com/emtrax-ltd)
 ```
