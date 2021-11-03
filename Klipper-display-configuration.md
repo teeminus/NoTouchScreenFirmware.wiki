@@ -132,7 +132,7 @@ pin: EXP1_1
 ```
 
 ## TFT24v1.1 and BTT SKR MINI v1.2
-Tested by: [MarsArtis](https://github.com/INeDiA)
+Tested by: [INeDiA](https://github.com/INeDiA)
 ```
 [board_pins]
 aliases:
