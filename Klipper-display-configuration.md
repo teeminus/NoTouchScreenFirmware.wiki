@@ -126,9 +126,6 @@ sclk_pin: EXP1_5
 sid_pin: EXP1_3
 encoder_pins: ^EXP2_3, ^EXP2_5
 click_pin: ^!EXP1_2
-
-[output_pin beeper]
-pin: EXP1_1
 ```
 
 ## TFT24v1.1 and BTT SKR MINI v1.2
@@ -148,6 +145,28 @@ spi_software_mosi_pin: PB7
 encoder_pins: ^PA9, ^PA10
 click_pin: ^!PB6
 spi_software_miso_pin: PA2 #this pin was unused on my board, change accordingly   
+```
+
+## TFT35v3 and BTT SKR 2
+Tested by: [levidurham](https://github.com/levidurham)
+```
+[board_pins]
+aliases:
+# EXP1 header
+EXP1_1=PC5, EXP1_3=PB1, EXP1_5=PE10, EXP1_7=PE12, EXP1_9=,
+EXP1_2=PB0, EXP1_4=PE9, EXP1_6=PE11, EXP1_8=PE13, EXP1_10=<5V>,
+# EXP2 header
+EXP2_1=PA6, EXP2_3=PE7, EXP2_5=PB2, EXP2_7=PC4, EXP2_9=,
+EXP2_2=PA5, EXP2_4=PA4, EXP2_6=PA7, EXP2_8=, EXP2_10=
+
+[display]
+lcd_type: emulated_st7920
+spi_software_miso_pin: EXP1_6
+spi_software_mosi_pin: EXP1_3
+spi_software_sclk_pin: EXP1_5
+en_pin: EXP1_4
+encoder_pins: ^EXP2_5, ^EXP2_3
+click_pin: ^!EXP1_2
 ```
 
 ## TFT35v3 and BTT SKR V1.4 Turbo
@@ -218,6 +237,36 @@ spi_software_miso_pin: EXP1_6
 encoder_pins: ^EXP2_5, ^EXP2_3
 click_pin: ^!EXP1_2
 ```
+
+## TFT35v3 E3 and BTT Octopus Pro
+Tested by: [kamermans](https://github.com/kamermans)
+```
+[board_pins]
+aliases:
+    # EXP1 header
+    EXP1_1=PE8, EXP1_2=PE7,
+    EXP1_3=PE9, EXP1_4=PE10,
+    EXP1_5=PE12, EXP1_6=PE13,    # Slot in the socket on this side
+    EXP1_7=PE14, EXP1_8=PE15,
+    EXP1_9=<GND>, EXP1_10=<5V>,
+
+    # EXP2 header
+    EXP2_1=PA6, EXP2_2=PA5,
+    EXP2_3=PB1, EXP2_4=PA4,
+    EXP2_5=PB2, EXP2_6=PA7,      # Slot in the socket on this side
+    EXP2_7=PC15, EXP2_8=<RST>,
+    EXP2_9=<GND>, EXP2_10=<5V> 
+
+[display]
+lcd_type: emulated_st7920
+en_pin: EXP1_4
+spi_software_sclk_pin: EXP1_5
+spi_software_mosi_pin: EXP1_3
+spi_software_miso_pin: EXP1_6
+encoder_pins: ^EXP2_5, ^EXP2_3
+click_pin: ^!EXP1_2
+```
+
 ## TFT35v3 E3 and BTT SKR V1.4
 Tested by: [wildjokerss](https://github.com/wildjokerss)
 ```
